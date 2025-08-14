@@ -1,0 +1,219 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: serif;
+}
+body {
+    background: linear-gradient(135deg, #00b894, #a29bfe);
+    font-family: 'Open Sans', sans-serif;
+}
+.custom-navbar .nav-link {
+    font-weight: 500;
+    text-transform: uppercase;
+    /* color: #2e7d32 !important; Kerala green */
+    transition: color 0.3s ease;
+  }
+  .custom-navbar .navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+  }
+.custom-navbar .nav-link:hover {
+    color: #1b5e20 !important;
+  }
+  
+.carousel-item img {
+    height: 700px;      /* adjust height as needed */
+    object-fit: cover;  /* crop to fill the area */
+}
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.5); /* Semi-transparent black background */
+    padding: 20px;
+    border-radius: 10px;
+    backdrop-filter: blur(5px); /* Optional: adds a blur effect behind */
+    color: #fff;
+    text-shadow: 1px 1px 10px rgba(0,0,0,0.7);
+    animation: fadeInUp 1s ease-in-out;
+}
+
+.carousel-caption h5 {
+    font-size: 2rem;
+    font-weight: 600;
+    font-family: 'Georgia', serif;
+    margin-bottom: 10px;
+}
+
+.carousel-caption p {
+    font-size: 1.1rem;
+    font-family: 'Segoe UI', sans-serif;
+}
+.navbar-nav .nav-item {
+    margin: 0 15px;
+  }
+  #topDestinations{
+      padding-top: 100px !important;
+  }
+  #topDestinations h1{
+      color: white;
+  }
+  .card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid #eee;
+}
+
+.card-title {
+    text-align: center;
+    font-weight: 600;
+    font-size: 1.25rem;
+    font-family: 'Playfair Display', serif;
+    color: #333;
+    margin-top: 10px;
+}
+
+/* h1{
+    text-align: center;
+}   */
+.pages h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+  }
+  
+  .pages p {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    text-align: justify;
+    padding: 0 10%;
+  }
+  .pages {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    background-color: #f9f9f9;
+    border-top: 2px solid #e2e2e2;
+  }
+  
+  .pages:nth-of-type(even) {
+    background-color: #ffffff;
+  }
+  .pages img {
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    margin-top: 2rem;
+  }
+  
+    
+h1,h2,h3,h5 {
+    font-size: 2.8rem;
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #1a1a1a;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+#gallery {
+    background-color: #80a8e4; /* Or any soft blue */
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+.gallery-img img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-img img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+#keralaMap {
+    padding: 60px 0;
+    background-color: #f5fdfb;
+    /* background-color: #65778800; */
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+  }
+footer {
+    background: linear-gradient(to bottom, #2d2d2d, #111);
+    color: #fff;
+}
+button {
+    background-color: #00b894;
+    transition: background-color 0.3s ease;
+}
+button:hover {
+    background-color: #00796b;
+}
+
+
+.uparrow {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background-color: #444; /* accent color */
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 50px;
+    font-size: 22px;
+    z-index: 999;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.uparrow:hover {
+    background-color: #0077cc;
+    transform: scale(1.1);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 300px;
+    }
+    .card {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+    .pages p {
+        padding: 0 5%;
+        font-size: 1rem;
+      }
+      .pages h1 {
+        font-size: 2rem;
+      }
+}
+@media (max-width: 576px) {
+    .carousel-item img {
+        height: 200px;
+    }
+}

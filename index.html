@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel</title>
+
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- Bootstrap CDN link -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+    <!-- google font -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans&display=swap" rel="stylesheet">
+
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Add inside <head> -->
+<style>
+  html {
+    scroll-behavior: smooth;
+  }
+</style>
+</head>
+
+<body>
+  <div class="container-fluid">
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary custom-navbar fixed-top">
+      <div class="container">
+        <!-- Logo / Brand -->
+        <a class="navbar-brand fw-bold text-success" href="#">KERALA</a>
+        <!-- Toggle button for mobile -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item px-3">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item px-3">
+              <a class="nav-link" href="#topDestinations">Destinations</a>
+            </li>
+            
+            <li class="nav-item dropdown px-3">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                Pages
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#Thekkady">Thekkady</a></li>
+                <li><a class="dropdown-item" href="#Athirapilly">Athirapilly</a></li>
+                <!-- <li><hr class="dropdown-divider"></li> -->
+                <li><a class="dropdown-item" href="#Kovalam">Kovalam</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#gallery">Gallery</a>
+            </li>
+            <li class="nav-item px-3">
+              <a class="nav-link" href="#keralaMap">Map</a>
+            </li>
+            
+            <!-- <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+              </li> -->
+          </ul>
+          <!-- <form class="d-flex" role="search">
+              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+              <button class="btn btn-outline-success" type="submit">Search</button>
+            </form> -->
+        </div>
+      </div>
+    </nav>
+    <!-- carousel -->
+    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators h-100">
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+          aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+          aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+          aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active" data-bs-interval="2000">
+          <img class="img-fluid d-block w-100" src="./images/bg1.avif" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Alleppey - Venice of the East</h5>
+            <p>Cruise through tranquil backwaters in traditional houseboats.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img class="img-fluid d-block w-100" src="./images/bg2.avif" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Munnar - Heaven in the Hills</h5>
+            <p>Breathe in the aroma of endless tea plantations in the cool misty mountains.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img class="img-fluid d-block w-100" src="./images/bg3.avif" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Kovalam – Where the Sea Meets the Sky</h5>
+            <p>Golden sands, whispering waves, and the shade of endless coconut palms.</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <!-- card -->
+    <div class="container pt-5 mb-5" id="topDestinations">
+      <h1>TOP DESTINATIONS</h1>
+      <div class="row justify-content-center pt-5">
+        <div class="col-md-4">
+          <a href="#Thekkadi" class="text-decoration-none text-dark">
+            <div class="card" style="width: 18rem;">
+              <img src="./images/Thekkady.webp" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Thekkady</h5>
+                <!-- <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p> -->
+                <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a href="#Athirapilly" class="text-decoration-none text-dark">
+            <div class="card" style="width: 18rem;">
+              <img src="./images/athirapilly.avif" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Athirapilly</h5>
+                <!-- <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p> -->
+                <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-4">
+          <a href="#Kovalam" class="text-decoration-none text-dark">
+            <div class="card" style="width: 18rem;">
+              <img src="./images/Kovalam.webp" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Kovalam</h5>
+                <!-- <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p> -->
+                <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+              </div>
+            </div>
+          </a>
+        </div>
+        <!-- <div class="col-md-4">
+              <div class="card" style="width: 18rem;">
+                <img src="./images/vagamon1.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                  <h5 class="card-title">Vagamon</h5> -->
+        <!-- <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p> -->
+        <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+        <!-- </div>
+              </div>
+            </div> -->
+      </div>
+    </div>
+
+    <!-- pages -->
+    <div class="container-fluid pt-5 pages" id="Thekkady">
+      <h1>Thekkady</h1>
+      <p class="pt-4">Thekkady is one of Kerala’s most famous tourist spots. It is known for its lush greenery,
+        wildlife, and spice plantations. Located in the Idukki district, it is home to the Periyar Wildlife Sanctuary.
+        This protected area is famous for its elephants, tigers, and a variety of bird species. The sanctuary also
+        includes the scenic Periyar Lake, where visitors can take boat rides and spot wildlife along the shores.
+
+        Thekkady is also celebrated for its rolling hills filled with cardamom, pepper, and tea plantations. This makes
+        it a paradise for nature lovers and photographers. Adventure seekers can go trekking, bamboo rafting, and border
+        hiking. The cool climate, fragrant spice gardens, and rich cultural experiences, such as Kathakali performances
+        and martial arts demonstrations, add to its appeal. It is definitely a must-visit destination in "God’s Own
+        Country".</p>
+
+      <img class="img-fluid w-100" src="./images/Thekkady.webp" alt="">
+    </div>
+
+    <div class="container-fluid pt-5 pages" id="Athirapilly">
+      <h1>Athirapilly</h1>
+      <p>Athirappilly, often referred to as the “Niagara of India,” is a stunning waterfall in Kerala’s Thrissur
+        district. It drops about 80 feet and stretches over 330 feet wide, making it the largest waterfall in the state.
+        Lush Sholayar forests and the Western Ghats surround Athirappilly, creating a paradise for nature enthusiasts
+        and photographers.
+
+        The waterfall comes from the Chalakudy River and offers breathtaking views during the monsoon season when the
+        water flow peaks. The area boasts diverse wildlife, including endangered species like the Great Hornbill,
+        Malabar Pied Hornbill, and lion-tailed macaques.
+
+        Athirappilly has also become a well-known filming spot for many Indian movies, which has added to its
+        popularity. Visitors can explore trekking trails, enjoy scenic viewpoints, and listen to the peaceful sound of
+        the falling water. It’s an ideal place for a day trip or part of a nature-filled tour in Kerala.</p>
+
+      <img class="img-fluid w-100" src="./images/athirapilly.avif" alt="">
+    </div>
+
+    <div class="container-fluid pt-5 pages" id="Kovalam">
+      <h1>Kovalam</h1>
+      <p>Kovalam is a famous beach destination near Thiruvananthapuram, Kerala. It has a crescent-shaped coastline and
+        golden sands. Kovalam consists of three adjoining beaches: Lighthouse Beach, Hawah Beach, and Samudra Beach.
+        Each beach has its own unique charm.
+
+        The iconic red-and-white striped lighthouse at Lighthouse Beach attracts many visitors, offering stunning views
+        of the Arabian Sea. The gentle waves and shallow waters make Kovalam great for swimming, sunbathing, and water
+        activities like surfing and parasailing.
+
+        Since the 1970s, Kovalam has been a popular tourist spot, drawing visitors from all over the world. It offers a
+        relaxed atmosphere, Ayurvedic massage centers, seaside cafes, and lively markets. Evenings in Kovalam are
+        enchanting, featuring beautiful sunsets and the calming sound of waves.
+
+        Whether you seek relaxation, adventure, or cultural experiences, Kovalam provides a perfect blend of leisure and
+        beauty. It is a must-visit location in Kerala.</p>
+
+      <img class="img-fluid w-100" src="./images/Kovalam.webp" alt="">
+    </div>
+  </div>
+
+  <!-- Gallery Section -->
+<div class="container mt-5 py-5" id="gallery">
+  <h1 class="text-center mb-4">Gallery</h1>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="gallery-img">
+        <img src="./images/Vagamon.webp" alt="vagamon" class="img-fluid rounded shadow-sm">
+        <p class="text-center mt-2">Vagamon</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="gallery-img">
+        <img src="./images/Vadakkumnathan_Temple.webp" alt="Vadakkumnathan" class="img-fluid rounded shadow-sm">
+        <p class="text-center mt-2">Vadakkumnathan Temple</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="gallery-img">
+        <img src="./images/Kasargod.webp" alt="Kasargod" class="img-fluid rounded shadow-sm">
+        <p class="text-center mt-2">Kasargod</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="gallery-img">
+        <img src="./images/Kumarakom.webp" alt="Kumarakom" class="img-fluid rounded shadow-sm">
+        <p class="text-center mt-2">Kumarakom</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="gallery-img">
+        <img src="./images/Bekal.webp" alt="Bekal" class="img-fluid rounded shadow-sm">
+        <p class="text-center mt-2">Bekal</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="gallery-img">
+        <img src="./images/Malampuzha.webp" alt="Malampuzha" class="img-fluid rounded shadow-sm">
+        <p class="text-center mt-2">Malampuzha</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="gallery-img">
+        <img src="./images/Palakkad.webp" alt="Palakkad" class="img-fluid rounded shadow-sm">
+        <p class="text-center mt-2">Palakkad</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="gallery-img">
+        <img src="./images/Nelliampathy.webp" alt="Nelliampathy" class="img-fluid rounded shadow-sm">
+        <p class="text-center mt-2">Nelliampathy</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="gallery-img">
+        <img src="./images/Ponmudi1.webp" alt="Ponmudi" class="img-fluid rounded shadow-sm">
+        <p class="text-center mt-2">Ponmudi</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+  <!-- Interactive Map Section -->
+<div class="container mt-5" id="keralaMap">
+  <h2 class="text-center mb-4">Explore Kerala on the Map</h2>
+  <div class="ratio ratio-16x9">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d1010235.423227031!2d76.8259714776797!3d8.476795880080834!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1skerala%20tourists%20places!5e0!3m2!1sen!2sin!4v1755153329113!5m2!1sen!2sin" width="800" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white pt-5 pb-3 mt-5">
+  <div class="container">
+    <div class="row d-flex justify-content-between">
+      <!-- About Section -->
+      <div class="col-md-4 mb-3">
+        <h5 class="text-uppercase" style="color: #4CAF50;">Kerala Tourism</h5>
+        <p style="font-size: 14px;">
+          Discover the serene backwaters, golden beaches, and lush landscapes of God’s Own Country.
+          This website is a demo project showcasing beautiful destinations.
+        </p>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="col-md-4 mb-3">
+        <h5 class="text-uppercase" style="color: #4CAF50;">Contact Us</h5>
+        <form id="contactForm">
+          <input type="text" class="form-control mb-2" placeholder="Your Name" style="border-radius: 5px;">
+          <input type="email" class="form-control mb-2" placeholder="Your Email" style="border-radius: 5px;">
+          <textarea class="form-control mb-2" rows="3" placeholder="Your Message" style="border-radius: 5px;"></textarea>
+          <button type="button" class="btn w-100" style="background-color: #4CAF50; color: white; border-radius: 5px;" onclick="fakeSubmit()">Send</button>
+        </form>
+        <p id="formMessage" class="mt-2" style="display:none; color: #90ee90;">
+          ✅ Your message has been sent (demo only).
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-3 text-center">
+        <h5 class="text-uppercase" style="color: #4CAF50;">Quick Links</h5>
+        <ul class="list-unstyled d-inline-block text-start" style="font-size: 14px;">
+          <li><a href="#" class="text-white text-decoration-none">Home</a></li>
+          <li><a href="#topDestinations" class="text-white text-decoration-none">Destinations</a></li>
+          <li><a href="#gallery" class="text-white text-decoration-none">Gallery</a></li>
+          <li><a href="#keralaMap" class="text-white text-decoration-none">Map</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr style="border-color: rgba(255,255,255,0.1);">
+    <p class="text-center mb-0" style="font-size: 13px;">&copy; 2025 Kerala Tourism | Demo Project</p>
+  </div>
+</footer>
+
+      <!-- Scroll to Top Button -->
+<a href="#" class="uparrow" title="Back to top">
+  <i class="fa-solid fa-angle-up"></i>
+</a>
+
+</body>
+
+<!-- bootstrap script -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+</html>
